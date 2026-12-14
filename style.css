@@ -49,3 +49,12 @@ footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify
 #media .entry h3{font-size:17px;line-height:1.5;margin:0}
 #media .entry h3 a[lang="zh-Hans"]{font-size:16px}
 #media .pubgroup{margin-top:26px}
+
+#media .pubgroup .archive-heading{font-size:21px;line-height:1.35;margin:16px 0 4px}
+#media .pubgroup .biblio{padding-bottom:5px}
+#archive .pubgroup .venue{margin:0 0 6px}
+@media(max-width:480px){
+  main{overflow-wrap:anywhere}
+  .intro{grid-template-columns:minmax(0,1fr)}
+  .biblio{padding-left:20px}
+}
