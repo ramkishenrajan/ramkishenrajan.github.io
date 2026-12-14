@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="robots" content="noindex"/>
+<title>Page not found | Ramkishen S. Rajan</title>
+<link rel="stylesheet" href="/style.css"/>
+<script>
+const cvLinks = new Map([
+  ["/Ramkishen_Rajan_Full_CV.pdf", "Full"],
+  ["/Ramkishen_Rajan_Selected_CV.pdf", "Selected"],
+  ["/Ramkishen_Rajan_One_Page_CV.pdf", "One-page"],
+  ["/Ramkishen S. Rajan - Full CV.pdf", "Full"],
+  ["/Ramkishen S. Rajan - Selected CV.pdf", "Selected"],
+  ["/Ramkishen S. Rajan - One-page CV.pdf", "One-page"]
+]);
+const version = cvLinks.get(location.pathname.replace(/%20/g, " "));
+if (version) location.replace("/Ramkishen-S-Rajan-" + version + "-CV.pdf" + location.search + location.hash);
+</script>
+</head>
+<body>
+<main class="wrap content">
+<h1 class="page-title">Page not found</h1>
+<p>Return to <a href="/">Ramkishen S. Rajan’s home page</a> or <a href="/cv.html">download a CV</a>.</p>
+</main>
+</body>
+</html>
