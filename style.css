@@ -44,3 +44,8 @@ footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify
   #research,#publications{margin-bottom:20px}
   #publications,#archive{padding-top:18px}
 }
+#media .entry{margin-bottom:17px}
+#media .entry .venue{margin:0 0 2px}
+#media .entry h3{font-size:17px;line-height:1.5;margin:0}
+#media .entry h3 a[lang="zh-Hans"]{font-size:16px}
+#media .pubgroup{margin-top:26px}
