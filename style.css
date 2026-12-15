@@ -28,12 +28,15 @@ footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify
 
 #research,#publications{margin-bottom:24px}
 #research .page-title{margin-bottom:16px}
-#research .question-group{margin:0 0 18px}
-#research .question-group h2{font-size:19px;line-height:1.4;margin:0 0 4px}
-#research .bodytext p:not(:last-child){margin-bottom:14px}
+#research .bodytext i{white-space:nowrap}
+#research .bodytext p{margin:0}
+#research .bodytext .topic-link{margin-top:10px;font-size:16px}
+#archive .topic-questions{max-width:72ch;margin:0 0 14px;font-size:17px;line-height:1.6}
+#archive .topic-questions p{margin:0}
+#archive .topic-questions p+p{margin-top:8px}
+#archive.is-filtering .topic-questions{display:none}
 #publications,#archive{padding-top:22px}
-#publications>div:first-child{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 18px;margin-bottom:16px}
-#publications h2,#publications .aside-link{margin:0}
+#publications h2{margin:0 0 16px}
 #publications .entry:not(:last-child){margin-bottom:18px}
 #archive h2{margin-bottom:6px}
 #archive .archive{margin-top:8px}
@@ -42,7 +45,6 @@ footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify
 #archive .archive-heading{margin:18px 0 9px}
 #archive .pubgroup summary{padding:12px 0}
 @media(max-width:480px){
-  #publications>div:first-child{flex-direction:column;gap:3px}
   #research,#publications{margin-bottom:20px}
   #publications,#archive{padding-top:18px}
 }
