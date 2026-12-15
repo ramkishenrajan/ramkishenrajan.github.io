@@ -99,3 +99,35 @@ footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify
   main{overflow-wrap:anywhere}
   .biblio{padding-left:20px}
 }
+
+
+.pubgroup summary{display:list-item;list-style-position:outside;margin-inline-start:1.1em}
+.pubgroup summary::marker{font-size:.84em}
+.pubgroup summary:focus-visible{outline-offset:2px}
+.venue,.entry h3,.archive-heading,.position{ text-wrap:pretty }
+.venue time{white-space:nowrap}
+article .venue a{color:var(--accent)}
+.pubgroup .biblio a{text-decoration-color:#9eacb0}
+.pubgroup .biblio a:hover,.pubgroup .biblio a:focus-visible{text-decoration-color:currentColor}
+#teaching .institution,#teaching li>div:first-child:not(:last-child){color:var(--accent)}
+#teaching .biblio>li+li{margin-top:6px}
+#teaching .biblio>li>div+div{margin-top:4px}
+#teaching .biblio i{font-style:italic}
+#policy .pubgroup .archive-heading{font-size:1.125rem;margin:20px 0 7px}
+@media(max-width:760px){
+  nav{gap:4px 17px}
+  nav a{padding:3px 0}
+  .profile-links a{display:inline-block;padding-block:3px}
+  #archive .pubgroup summary{padding-block:14px}
+  .pubgroup summary{margin-inline-start:1.05em}
+  .entry h3,.section .entry h3,.section .venue{text-wrap:pretty}
+}
+@media(max-width:380px){
+  .wrap{width:calc(100% - 32px)}
+  nav{column-gap:12px;font-size:.96875rem}
+  .intro{column-gap:12px}
+  .identity h1{font-size:clamp(1.5rem,7.2vw,1.7rem)}
+}
+@media(max-width:344px){
+  nav{column-gap:10px;font-size:.9375rem}
+}
