@@ -64,8 +64,7 @@ footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify
 .page-title{font-size:clamp(1.875rem,3vw,2.125rem);line-height:1.25;margin:0 0 16px;letter-spacing:-.4px}.bodytext .cv-link{margin:0 0 15px}.cv-link a{text-decoration-thickness:1px}#cv .venue{margin-top:25px}
 
 #research,#publications{margin-bottom:24px}
-.content .bodytext>p,.content #policy>div>p{max-width:72ch}
-.content #media>p{max-width:52ch;text-wrap:balance}
+.content .bodytext>p,.content #policy>div>p,.content #media>p{max-width:72ch}
 .section h2.archive-heading{margin:1.15em 0 .55em}
 #research .bodytext i{white-space:nowrap}
 #research .bodytext p{margin:0}
