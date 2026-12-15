@@ -28,6 +28,8 @@ footer{border-top:1px solid var(--rule);padding:22px 0 35px;display:flex;justify
 
 #research,#publications{margin-bottom:24px}
 #research .page-title{margin-bottom:16px}
+#research .question-group{margin:0 0 18px}
+#research .question-group h2{font-size:19px;line-height:1.4;margin:0 0 4px}
 #research .bodytext p:not(:last-child){margin-bottom:14px}
 #publications,#archive{padding-top:22px}
 #publications>div:first-child{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 18px;margin-bottom:16px}
